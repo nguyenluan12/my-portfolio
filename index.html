@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-vi="Nguyễn Hữu Tần | Lập Trình Viên Frontend" data-en="Nguyen Huu Tan | Frontend Developer">Nguyễn Hữu Tần | Lập Trình Viên Frontend</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#" class="logo"><img src="img/logo/Me.jpeg" alt="Logo" id="logo-me">Louis.</a>
+            <ul class="nav-menu">
+                <li><a href="#projects" class="nav-link" data-vi="Dự Án" data-en="Projects">Dự Án</a></li>
+                <li><a href="#about" class="nav-link" data-vi="Giới Thiệu" data-en="About">Giới Thiệu</a></li>
+                <li><a href="#contact" class="nav-link" data-vi="Liên Hệ" data-en="Contact">Liên Hệ</a></li>
+            </ul>
+            <div class="nav-controls">
+                <div id="theme-switcher" class="theme-switcher">
+                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </div>
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="vi">VI</button>
+                    <span class="lang-sep">|</span>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero__content container">
+                <h1 class="hero__title">
+                    <span data-vi="Xin chào, tôi là Nguyễn Hữu Tần (Louis)" data-en="Hello, I'm Nguyen Huu Tan (Louis)">Xin chào, tôi là Nguyễn Hữu Tần (Louis)</span>
+                    <span data-vi="Lập Trình Viên Frontend" data-en="Frontend Developer">Lập Trình Viên Frontend</span>
+                </h1>
+                <p class="hero__description" data-vi="Một Lập trình viên Frontend đầy nhiệt huyết với nền tảng vững chắc về React, Next.js và Tailwind CSS, luôn mong muốn đóng góp cho các dự án web hiện đại và không ngừng học hỏi công nghệ mới." data-en="A passionate Frontend Developer with a solid background in React, Next.js, and Tailwind CSS, eager to contribute to modern web projects and continuously learn new technologies.">
+                    Một Lập trình viên Frontend đầy nhiệt huyết với nền tảng vững chắc về React, Next.js và Tailwind CSS, luôn mong muốn đóng góp cho các dự án web hiện đại và không ngừng học hỏi công nghệ mới.
+                </p>
+                <a href="#projects" class="btn btn-primary" data-vi="Xem các dự án của tôi" data-en="View My Projects">Xem các dự án của tôi</a>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2 class="section-title" data-vi="Các Dự Án Nổi Bật" data-en="Featured Projects">Các Dự Án Nổi Bật</h2>
+                <div class="projects__grid">
+                    <div class="project-card">
+                        <img src="https://picsum.photos/400/300?random=4" alt="Web App học tiếng Anh Naschool" class="project-card__image">
+                        <div class="project-card__content">
+                            <h3 class="project-card__title" data-vi="Naschool - Web App Học Tiếng Anh" data-en="Naschool - English Learning Web App">Naschool - Web App Học Tiếng Anh</h3>
+                            <p class="project-card__description" data-vi="Xây dựng ứng dụng web học tiếng Anh với nhiều chức năng, tích hợp OpenAI API để nâng cao trải nghiệm." data-en="Building an English learning web app with multiple features, integrated with OpenAI API to enhance user experience."></p>
+                            <p class="project-card__tech"><strong>Tech:</strong> Next.js, NodeJS, Prisma, Tailwind, OpenAI API, PostgreSQL, NextAuth.</p>
+                            <div class="project-card__links">
+                                <a href="https://github.com/nguyenluan12/na-stories" target="_blank" class="btn btn-outline" data-vi="Mã Nguồn" data-en="Source Code">Mã Nguồn</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="https://picsum.photos/400/300?random=6" alt="Ứng dụng To Do List" class="project-card__image">
+                        <div class="project-card__content">
+                            <h3 class="project-card__title" data-vi="To Do List Web App" data-en="To Do List Web App">To Do List Web App</h3>
+                            <p class="project-card__description" data-vi="Phát triển một ứng dụng ghi chú công việc (Todo App) với đầy đủ các chức năng tạo, đọc, sửa, xóa (CRUD) thông qua RESTful API." data-en="Developed a Todo App with full CRUD operations, featuring persistent storage and a RESTful API."></p>
+                            <p class="project-card__tech"><strong>Tech:</strong> Next.js, Tailwind, Prisma, PostgreSQL.</p>
+                            <div class="project-card__links">
+                                <a href="https://github.com/nguyenluan12/todo-app" target="_blank" class="btn btn-outline" data-vi="Mã Nguồn" data-en="Source Code">Mã Nguồn</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="https://picsum.photos/400/300?random=3" alt="Ứng dụng dự báo thời tiết" class="project-card__image">
+                        <div class="project-card__content">
+                            <h3 class="project-card__title" data-vi="Ứng Dụng Dự Báo Thời Tiết" data-en="Forecast Weather App">Ứng Dụng Dự Báo Thời Tiết</h3>
+                            <p class="project-card__description" data-vi="Tạo một trang web dự báo thời tiết sử dụng dữ liệu từ Weather API để cung cấp thông tin chính xác." data-en="Created a weather forecast website using a Weather API to provide accurate information."></p>
+                            <p class="project-card__tech"><strong>Tech:</strong> ReactJS, Javascript, HTML, CSS.</p>
+                            <div class="project-card__links">
+                                <a href="https://forecast-weather-new-app.vercel.app/" target="_blank" class="btn btn-secondary" data-vi="Xem Live" data-en="View Live">Xem Live</a>
+                                <a href="https://github.com/nguyenluan12/forecast-weather-new-app" target="_blank" class="btn btn-outline" data-vi="Mã Nguồn" data-en="Source Code">Mã Nguồn</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="https://picsum.photos/400/300?random=5" alt="Web App xem phim" class="project-card__image">
+                        <div class="project-card__content">
+                            <h3 class="project-card__title" data-vi="Web App Xem Phim" data-en="Movie Web App">Web App Xem Phim</h3>
+                            <p class="project-card__description" data-vi="Thiết kế và triển khai giao diện người dùng đáp ứng (responsive) cho một nền tảng xem phim trực tuyến." data-en="Designed and implemented a responsive user interface for a movie streaming platform."></p>
+                            <p class="project-card__tech"><strong>Tech:</strong> ReactJS, Javascript, Tailwind.</p>
+                            <div class="project-card__links">
+                                <a href="https://github.com/nguyenluan12/movies-app" target="_blank" class="btn btn-outline" data-vi="Mã Nguồn" data-en="Source Code">Mã Nguồn</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title" data-vi="Giới Thiệu" data-en="About Me">Giới Thiệu</h2>
+                <div class="about__tabs">
+                    <button class="about__tab active" data-tab="about-me" data-vi="Về Bản Thân" data-en="About Me">Về Bản Thân</button>
+                    <button class="about__tab" data-tab="education" data-vi="Học Vấn" data-en="Education">Học Vấn</button>
+                </div>
+                <div class="about__content-container">
+                    <div class="about__content-panel active" data-content="about-me">
+                        <img src="img/logo/Me.jpeg" alt="Ảnh chân dung của Nguyễn Hữu Tần" class="about__image">
+                        <div class="about__text">
+                            <p data-vi="Là một Lập trình viên Frontend tự chủ và đam mê, tôi có kinh nghiệm làm việc với các công nghệ web hiện đại như React, Next.js và Tailwind CSS. Tôi luôn sẵn sàng đóng góp cho các dự án và không ngừng học hỏi để phát triển bản thân." data-en="As a self-motivated and passionate Frontend Developer, I have experience with modern web technologies like React, Next.js, and Tailwind CSS. I am always ready to contribute to projects and continuously learn to improve myself.">Là một Lập trình viên Frontend tự chủ và đam mê, tôi có kinh nghiệm làm việc với các công nghệ web hiện đại như React, Next.js và Tailwind CSS. Tôi luôn sẵn sàng đóng góp cho các dự án và không ngừng học hỏi để phát triển bản thân.</p>
+                            <p data-vi="Các kỹ năng & công nghệ của tôi:" data-en="My Skills & Technologies:">Các kỹ năng & công nghệ của tôi:</p>
+                            <ul class="skills-list">
+                                <li>JavaScript, TypeScript</li>
+                                <li>React, Next.js</li>
+                                <li>HTML, CSS, Tailwind</li>
+                                <li>PHP, RESTful API</li>
+                                <li>MySQL, PostgreSQL</li>
+                                <li>Git, Linux, Prisma</li>
+                                <li>Figma, Canva</li>
+                                <li data-vi="Tiếng Anh (B2 Aptis)" data-en="English (B2 Aptis)">Tiếng Anh (B2 Aptis)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="about__content-panel" data-content="education">
+                        <div class="education-item">
+                            <h3 class="education-item__university" data-vi="Trường Đại học Khoa học Tự nhiên, ĐHQGHN" data-en="VNU University of Science, HUS">Trường Đại học Khoa học Tự nhiên, ĐHQGHN</h3>
+                            <p class="education-item__major" data-vi="Chuyên ngành: Khoa học Máy tính và Thông tin | 2021 - 2025 (Dự kiến)" data-en="Major: Computer and Information Science | 2021 - 2025 (Expected)">Chuyên ngành: Khoa học Máy tính và Thông tin | 2021 - 2025 (Dự kiến)</p>
+                            <p class="education-item__description" data-vi="Trong quá trình học, tôi đã được trang bị nền tảng kiến thức vững chắc về tư duy logic, cấu trúc dữ liệu, giải thuật và các mô hình toán học, giúp tôi giải quyết các vấn đề phức tạp trong lập trình một cách hiệu quả." data-en="During my studies, I was equipped with a solid foundation in logical thinking, data structures, algorithms, and mathematical models, which helps me effectively solve complex programming problems."></p>
+                            <p data-vi="Các môn học tiêu biểu:" data-en="Key Courseworks:">Các môn học tiêu biểu:</p>
+                            <ul class="skills-list">
+                                <li data-vi="Lập trình hướng đối tượng (OOP)" data-en="Object-Oriented Programming (OOP)">Lập trình hướng đối tượng (OOP)</li>
+                                <li data-vi="Cấu trúc dữ liệu & Giải thuật (DSA)" data-en="Data Structures & Algorithms (DSA)">Cấu trúc dữ liệu & Giải thuật (DSA)</li>
+                                <li data-vi="Hệ điều hành (OS)" data-en="Operating Systems (OS)">Hệ điều hành (OS)</li>
+                                <li data-vi="Cơ sở dữ liệu" data-en="Databases">Cơ sở dữ liệu</li>
+                                <li data-vi="Học máy (Machine Learning)" data-en="Machine Learning">Học máy (Machine Learning)</li>
+                                <li data-vi="Thị giác máy tính" data-en="Computer Vision">Thị giác máy tính</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title" data-vi="Liên Hệ" data-en="Get In Touch">Liên Hệ</h2>
+                <p data-vi="Bạn có một dự án thú vị hoặc một cơ hội việc làm? Hãy kết nối với tôi!" data-en="Have an interesting project or a job opportunity? Let's connect!">Bạn có một dự án thú vị hoặc một cơ hội việc làm? Hãy kết nối với tôi!</p>
+                <a href="mailto:huuluan0511@gmail.com" class="btn btn-primary" data-vi="Gửi Email" data-en="Send Email">Gửi Email</a>
+                <div class="contact__socials">
+                    <a href="https://github.com/nguyenluan12" target="_blank" class="social-link" aria-label="GitHub">
+                        <i data-feather="github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/lu%C3%A2n-h%E1%BB%AFu-464b6230a/" target="_blank" class="social-link" aria-label="LinkedIn">
+                        <i data-feather="linkedin"></i>
+                    </a>
+                    <a href="https://facebook.com/HuuLuannn" target="_blank" class="social-link" aria-label="Facebook">
+                        <i data-feather="facebook"></i>
+                    </a>
+                    <a href="mailto:huuluan0511@gmail.com" class="social-link" aria-label="Email">
+                        <i data-feather="mail"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Nguyễn Hữu Tần. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="script.js"></script>
+</body>
+</html>

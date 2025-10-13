@@ -1,0 +1,665 @@
+/* --- THIẾT LẬP CƠ BẢN & BIẾN MÀU --- */
+/* --- THIẾT LẬP CƠ BẢN & BIẾN MÀU --- */
+:root {
+    --primary-color: #00A8CC;
+
+    /* Mặc định là Dark Mode */
+    --bg-color: #0F172A;
+    --surface-color: #1E293B;
+    --text-color: #E2E8F0;
+    --heading-color: #FFFFFF;
+    --header-bg: rgba(15, 23, 42, 0.8);
+    --skill-bg: var(--bg-color);
+
+    --font-family: 'Poppins', sans-serif;
+}
+
+/* Định nghĩa các biến cho Giao diện Sáng (Light Mode) */
+body.light-mode {
+    --bg-color: #F8FAFC;
+    --surface-color: #FFFFFF;
+    --text-color: #475569;
+    --heading-color: #0F172A;
+    --header-bg: rgba(238, 247, 249, 0.85); 
+    --skill-bg: #E2E8F0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* --- BỐ CỤC CHUNG --- */
+section {
+    padding: 6rem 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    font-weight: 600;
+    color: var(--heading-color);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* --- HEADER & NAVBAR --- */
+.header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    background-color: var(--header-bg);  /* Màu nền tối mờ */
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--surface-color);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 5rem;
+}
+#logo-me {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 1rem;
+}
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--heading-color);
+}
+
+.nav-menu {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-link {
+    font-weight: 600;
+    color: var(--text-color);
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--primary-color); /* Hiệu ứng hover đổi màu nhấn */
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.hero__title {
+    font-size: clamp(2.5rem, 5vw, 4rem); /* Kích thước font linh hoạt */
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+    color: var(--heading-color);
+}
+
+.hero__title span {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--text-color);
+}
+
+/* Hiệu ứng gradient cho dòng chữ chính để tạo điểm nhấn */
+.hero__title > span:last-child {
+    background: linear-gradient(90deg, var(--primary-color), var(--heading-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+}
+
+
+.hero__description {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto 2.5rem;
+}
+
+/* --- BUTTONS --- */
+.btn {
+    display: inline-block;
+    padding: 0.8rem 1.8rem;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: var(--bg-color);
+    font-weight: 700;
+}
+
+.btn-primary:hover {
+    background-color: transparent;
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+.btn-secondary {
+    background-color: var(--surface-color);
+    color: var(--heading-color);
+}
+
+.btn-secondary:hover {
+    background-color: var(--primary-color);
+    color: var(--bg-color);
+}
+
+.btn-outline {
+    background-color: transparent;
+    border: 2px solid var(--surface-color);
+    color: var(--text-color);
+}
+
+.btn-outline:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+
+/* --- PROJECTS SECTION --- */
+.projects__grid {
+    display: grid;
+    /* Cho phép các card tự điều chỉnh kích thước */
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.project-card {
+    background-color: var(--surface-color);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px); /* Hiệu ứng "nhấc" card lên khi hover */
+    box-shadow: 0 10px 30px rgba(0, 168, 204, 0.2); /* Đổ bóng màu nhấn */
+}
+
+.project-card__image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.project-card__content {
+    padding: 1.5rem;
+}
+
+.project-card__title {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: var(--heading-color);
+}
+
+.project-card__description {
+    font-size: 0.95rem;
+}
+
+.project-card__links {
+    margin-top: 1.5rem;
+    display: flex;
+    gap: 1rem;
+}
+
+/* --- ABOUT SECTION --- */
+.about {
+    background-color: var(--surface-color); /* Nền khác biệt để tách section */
+}
+
+.about__content {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+}
+
+.about__image {
+    width: 300px;
+    height: 300px;
+    margin-right: 5px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid var(--primary-color);
+}
+
+.about__text {
+    flex: 1;
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+}
+
+.skills-list li {
+    background-color: var(--skill-bg); /* SỬA LẠI THÀNH BIẾN NÀY */
+    color: var(--text-color);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* --- KIỂU CHO TAB TRONG PHẦN GIỚI THIỆU --- */
+.about__tabs {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.about__tab {
+    background: none;
+    border: none;
+    padding: 0.5rem 0;
+    font-family: var(--font-family);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text-color);
+    cursor: pointer;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* Gạch chân cho tab */
+.about__tab::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: var(--primary-color);
+    transform: scaleX(0); /* Mặc định ẩn gạch chân */
+    transition: transform 0.3s ease;
+}
+
+.about__tab:hover {
+    color: var(--primary-color);
+}
+
+/* Kiểu cho tab đang được chọn (active) */
+.about__tab.active {
+    color: var(--primary-color);
+}
+
+.about__tab.active::after {
+    transform: scaleX(1); /* Hiện gạch chân */
+}
+
+/* Logic ẩn/hiện nội dung của tab */
+.about__content-panel {
+    display: none; /* Mặc định ẩn tất cả nội dung */
+    animation: fadeIn 0.5s;
+}
+
+.about__content-panel.active {
+    display: flex; /* Chỉ hiện nội dung của tab active */
+    align-items: center; /* Căn giữa nội dung tab "Về bản thân" */
+}
+
+/* Nội dung tab học vấn chỉ cần hiển thị dạng block */
+.about__content-panel[data-content="education"].active {
+    display: block;
+}
+
+/* Animation mờ dần khi chuyển tab */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Kiểu cho phần nội dung học vấn */
+.education-item__university {
+    color: var(--heading-color);
+    font-size: 1.5rem;
+}
+.education-item__major {
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+/* --- CONTACT & FOOTER --- */
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.footer {
+    text-align: center;
+    padding: 2rem 0;
+    background-color: var(--surface-color);
+    margin-top: 4rem;
+}
+
+
+/* --- RESPONSIVE & HAMBURGER MENU --- */
+.hamburger {
+    display: none; /* Mặc định ẩn trên màn hình lớn */
+    cursor: pointer;
+}
+
+.bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    background-color: var(--heading-color);
+    transition: all 0.3s ease-in-out;
+}
+
+/* Media Query cho màn hình nhỏ (tablets & mobile) */
+@media(max-width: 768px) {
+    .hamburger {
+        display: block; /* Hiện hamburger */
+    }
+
+    /* Hiệu ứng biến hamburger thành dấu 'X' khi active */
+    .hamburger.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+    .hamburger.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    .hamburger.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    .nav-menu {
+        position: fixed;
+        left: -100%; /* Ẩn menu ra ngoài màn hình */
+        top: 5rem; /* Nằm ngay dưới header */
+        flex-direction: column;
+        background-color: var(--surface-color);
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .nav-menu.active {
+        left: 0; /* Hiện menu khi active */
+    }
+
+    .nav-menu li {
+        padding: 1.5rem 0;
+    }
+}
+/* --- TINH CHỈNH RESPONSIVE --- */
+@media(max-width: 992px) {
+    /* Điều chỉnh cho màn hình nhỏ hơn, như máy tính bảng */
+
+    /* Áp dụng cho tab "Về Bản Thân" */
+    .about__content-panel[data-content="about-me"].active {
+        flex-direction: column; 
+        text-align: center;
+    }
+
+    .about__image {
+        margin-bottom: 2rem;
+        margin-right: 0; 
+    }
+
+    /* THÊM MỚI: Căn giữa nội dung cho tab "Học Vấn" */
+    .about__content-panel[data-content="education"].active {
+        text-align: center;
+    }
+    
+    /* THÊM MỚI: Căn giữa danh sách kỹ năng trong cả 2 tab */
+    .skills-list {
+        justify-content: center;
+    }
+}
+
+@media(max-width: 480px) {
+    /* Điều chỉnh cho màn hình điện thoại */
+    .hero__title {
+        font-size: 2.5rem; /* Giảm kích thước font tiêu đề chính */
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .projects__grid {
+        /* Chỉ hiển thị 1 dự án mỗi hàng */
+        grid-template-columns: 1fr;
+    }
+}
+
+/* --- THEME SWITCHER --- */
+.theme-switcher {
+    cursor: pointer;
+    margin-left: 1rem;
+    color: var(--heading-color);
+    /* Tạo khung chứa cho hoạt ảnh */
+    position: relative;
+    width: 24px;
+    height: 24px;
+    overflow: hidden; /* Ẩn các icon khi chúng di chuyển ra ngoài */
+}
+
+.theme-switcher svg {
+    pointer-events: none;
+    /* Định vị tuyệt đối để xếp chồng lên nhau */
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Sắp xếp lại vị trí trên mobile */
+@media(max-width: 768px) {
+    .nav-menu {
+        /* ... giữ nguyên ... */
+    }
+    
+    /* Đẩy switcher ra trước hamburger trên mobile */
+    .theme-switcher {
+        order: 1; 
+    }
+    .hamburger {
+        order: 2;
+    }
+    .navbar {
+        gap: 1.5rem;
+    }
+}
+/* Mặc định, ẩn cả hai icon đi */
+.theme-switcher .icon-sun,
+.theme-switcher .icon-moon {
+    display: none;
+}
+
+/* Trong Dark Mode (mặc định), chỉ hiện icon mặt trời */
+body:not(.light-mode) .theme-switcher .icon-sun {
+    display: block;
+}
+
+/* Trong Light Mode, chỉ hiện icon mặt trăng */
+body.light-mode .theme-switcher .icon-moon {
+    display: block;
+}
+
+/* --- ĐỊNH NGHĨA HOẠT ẢNH CHO ICON --- */
+@keyframes slideUpExit {
+    to {
+        transform: translateY(-150%);
+        opacity: 0;
+    }
+}
+
+@keyframes slideUpEnter {
+    from {
+        transform: translateY(150%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideDownExit {
+    to {
+        transform: translateY(150%);
+        opacity: 0;
+    }
+}
+
+@keyframes slideDownEnter {
+    from {
+        transform: translateY(-150%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Các lớp (class) để kích hoạt hoạt ảnh */
+.exit-up {
+    animation: slideUpExit 0.4s forwards;
+}
+.enter-up {
+    animation: slideUpEnter 0.4s forwards;
+}
+.exit-down {
+    animation: slideDownExit 0.4s forwards;
+}
+.enter-down {
+    animation: slideDownEnter 0.4s forwards;
+}
+
+/* --- KIỂU CHO CÁC LIÊN KẾT MẠNG XÃ HỘI --- */
+.contact__socials {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 3rem; /* Tạo khoảng cách với nút email */
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: var(--surface-color);
+    color: var(--text-color);
+    transition: all 0.3s ease;
+}
+
+.social-link:hover {
+    background-color: var(--primary-color);
+    color: var(--bg-color); /* Đổi màu icon thành màu nền để nổi bật */
+    transform: translateY(-5px); /* Hiệu ứng nhấc lên */
+}
+
+/* Kích thước của icon bên trong thẻ <a> */
+.social-link svg {
+    width: 24px;
+    height: 24px;
+}
+
+/* --- KIỂU CHO LANGUAGE SWITCHER --- */
+.nav-controls {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.lang-switcher {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-left: -0.5rem; /* Giảm khoảng cách thừa */
+}
+
+.lang-btn {
+    background: none;
+    border: none;
+    font-family: var(--font-family);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    color: var(--text-color);
+    opacity: 0.6;
+    transition: opacity 0.3s ease, color 0.3s ease;
+}
+
+.lang-btn.active {
+    opacity: 1;
+    color: var(--primary-color);
+}
+
+.lang-sep {
+    color: var(--text-color);
+    opacity: 0.4;
+}
+
+/* Sắp xếp lại trên mobile */
+@media(max-width: 768px) {
+    .nav-controls {
+        order: 1;
+    }
+    .hamburger {
+        order: 2;
+    }
+}
